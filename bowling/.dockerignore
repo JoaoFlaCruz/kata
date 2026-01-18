@@ -1,0 +1,10 @@
+build/
+.ccache/
+.git/
+node_modules/
+dist/
+*.o
+*.a
+*.so
+*.exe
+*.out

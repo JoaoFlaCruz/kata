@@ -1,0 +1,29 @@
+# Build artifacts
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+CTestTestfile.cmake
+Testing/
+*.cmake
+
+# Binaries / objects
+*.o
+*.a
+*.so
+*.dylib
+*.exe
+*.out
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# Cache
+.ccache/
+
+# Logs
+*.log

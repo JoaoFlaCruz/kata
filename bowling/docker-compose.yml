@@ -1,0 +1,16 @@
+services:
+  cpp:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+      args:
+        USER: dev
+        UID: 1000
+        GID: 1000
+    working_dir: /work
+    volumes:
+      - .:/work:cached
+      - ./.ccache:/ccache
+    environment:
+      - CCACHE_DIR=/ccache
+    tty: true
