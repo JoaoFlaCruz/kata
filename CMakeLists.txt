@@ -8,12 +8,14 @@ set(CMAKE_CXX_EXTENSIONS OFF)
 # 1) Sua biblioteca (AGORA é um target real, não "-ltest_lib")
 add_library(test_lib STATIC
   src/test_lib/test_lib.cpp
+  src/calculadora/calculadora.cpp
 )
 
 # Onde ficam os headers (para #include "test_lib/test_lib.hpp")
 target_include_directories(test_lib PUBLIC
   ${CMAKE_CURRENT_SOURCE_DIR}/src
   ${CMAKE_CURRENT_SOURCE_DIR}/src/test_lib
+  ${CMAKE_CURRENT_SOURCE_DIR}/src/calculadora
 )
 
 # 2) Seu executável
@@ -36,6 +38,7 @@ if(BUILD_TESTING)
 
   add_executable(unit_tests
     tests/test_lib/test_lib_test.cpp
+    tests/calculadora/calculadora_test.cpp
   )
 
   target_link_libraries(unit_tests PRIVATE test_lib GTest::gtest_main)
